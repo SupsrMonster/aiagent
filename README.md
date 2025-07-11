@@ -1,4 +1,4 @@
-# remembering-promise
+# voicevox_resource
 
 remembering-promise
 ========
